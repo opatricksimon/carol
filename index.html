@@ -1,0 +1,2884 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Transforme padrões familiares e reconquiste seu lugar. Tatuagem Sistêmica e Liberação Sistêmica com Carol Costa.">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Carol Costa — Feche o ciclo. Retome seu lugar.">
+    <meta property="og:description" content="Transforme padrões familiares e reconquiste seu lugar. Tatuagem Sistêmica e Liberação Sistêmica.">
+    <meta property="og:image" content="https://i.postimg.cc/mhf7dFgW/1767390965320_019b80b5_5dc3_7ebe_8d8f_1e832c1e9d6f.png">
+    <meta property="og:type" content="website">
+    
+    <title>Carol Costa — Tatuagem Sistêmica & Liberação Sistêmica</title>
+    
+    <!-- Fontes Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+        /* ========================================
+           VARIÁVEIS & RESET
+        ======================================== */
+        :root {
+            --bordeaux: #600f19;
+            --bordeaux-dark: #4d050f;
+            --bordeaux-light: #70000d;
+            --bege: #F5F0E6;
+            --bege-dark: #ffaa00;
+            --dourado: #f1d588b5;
+            --dourado-light: #a67e06;
+            --preto: #222121;
+            --branco: #ffffff;
+            
+            --font-serif: 'Cormorant Garamond', Georgia, serif;
+            --font-sans: 'Inter', system-ui, sans-serif;
+            
+            --text-shadow-light: 0 2px 4px rgba(0, 0, 0, 0.3);
+            --text-shadow-strong: 0 2px 8px rgba(0, 0, 0, 0.5), 0 4px 16px rgba(0, 0, 0, 0.3);
+            
+            --section-padding: clamp(4rem, 10vw, 8rem);
+            --container-max: 1200px;
+            --container-narrow: 800px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            font-weight: 300;
+            color: var(--bege);
+            background-color: var(--bordeaux);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* ========================================
+           TIPOGRAFIA
+        ======================================== */
+        h1, h2, h3, h4 {
+            font-family: var(--font-serif);
+            font-weight: 400;
+            line-height: 1.2;
+            text-shadow: 
+                0 2px 4px rgba(119, 94, 94, 0.4),
+                0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            letter-spacing: -0.02em;
+            text-shadow: 
+                0 2px 8px rgba(0, 0, 0, 0.5),
+                0 4px 20px rgba(0, 0, 0, 0.4),
+                0 8px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        /* ========================================
+           EYEBROWS COM BADGE/MOLDURA
+        ======================================== */
+        .hero__eyebrow,
+        .sobre__eyebrow,
+        .servicos__eyebrow,
+        .para-quem__eyebrow,
+        .galeria__eyebrow,
+        .depoimentos__eyebrow,
+        .faq__eyebrow,
+        .cta-final__eyebrow {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            padding: 0.5rem 1.25rem;
+            border-radius: 2rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .hero__eyebrow,
+        .servicos__eyebrow,
+        .para-quem__eyebrow,
+        .depoimentos__eyebrow,
+        .cta-final__eyebrow,
+        .cta-mid__eyebrow {
+            color: var(--dourado);
+            background: rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(201, 168, 76, 0.3);
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+        }
+
+        .sobre__eyebrow,
+        .galeria__eyebrow,
+        .faq__eyebrow {
+            color: var(--bordeaux);
+            background: rgba(114, 47, 55, 0.08);
+            border: 1px solid rgba(114, 47, 55, 0.15);
+            text-shadow: none;
+        }
+
+        /* ========================================
+           TÍTULOS
+        ======================================== */
+        .hero__title,
+        .servicos__title,
+        .para-quem__title,
+        .depoimentos__title,
+        .cta-final__title,
+        .cta-mid__title {
+            text-shadow: 
+                0 2px 8px rgba(0, 0, 0, 0.6),
+                0 4px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .hero__title em,
+        .servicos__title em,
+        .cta-final__title em,
+        .cta-mid__title em {
+            font-style: italic;
+            background: linear-gradient(
+                90deg,
+                var(--dourado) 0%,
+                var(--dourado-light) 25%,
+                var(--dourado) 50%,
+                var(--dourado-light) 75%,
+                var(--dourado) 100%
+            );
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shimmer 3s linear infinite;
+        }
+
+        .sobre__title,
+        .galeria__title,
+        .faq__title {
+            text-shadow: none;
+        }
+
+        /* ========================================
+           SUBTÍTULO HERO
+        ======================================== */
+        .hero__subtitle {
+            font-family: var(--font-serif);
+            font-size: clamp(1rem, 2vw, 1.3rem);
+            font-weight: 400;
+            font-style: italic;
+            color: var(--bege);
+            margin-bottom: 2.5rem;
+            max-width: 550px;
+            margin-left: auto;
+            margin-right: auto;
+            text-shadow: 
+                0 2px 8px rgba(0, 0, 0, 0.8),
+                0 4px 16px rgba(0, 0, 0, 0.6);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        /* ========================================
+           BOTÕES (UNIFICADO - SEM DUPLICAÇÃO)
+        ======================================== */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 1rem 2.5rem;
+            font-family: var(--font-sans);
+            font-size: 0.85rem;
+            font-weight: 500;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            border: none;
+            cursor: pointer;
+            transition: all 0.4s ease;
+        }
+
+        .btn--primary {
+            background: var(--dourado);
+            color: var(--preto);
+            box-shadow: 
+                0 4px 15px rgba(152, 124, 48, 0.4),
+                0 2px 4px rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .btn--primary:hover {
+            background: var(--dourado-light);
+            transform: translateY(-2px);
+            box-shadow: 
+                0 8px 25px rgba(201, 168, 76, 0.5),
+                0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn--outline {
+            background: transparent;
+            color: var(--branco);
+            border: 1px solid var(--branco);
+        }
+
+        .btn--outline:hover {
+            background: var(--branco);
+            color: var(--bordeaux);
+        }
+
+        /* ========================================
+           UTILIDADES
+        ======================================== */
+        .container {
+            width: 100%;
+            max-width: var(--container-max);
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .container--narrow {
+            max-width: var(--container-narrow);
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: 
+                opacity 1s cubic-bezier(0.4, 0, 0.2, 1),
+                transform 1s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ========================================
+           BARRA DE PROGRESSO
+        ======================================== */
+        .progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 2px;
+            background: var(--dourado);
+            z-index: 9999;
+            transition: width 0.1s ease-out;
+        }
+
+        /* ========================================
+           HEADER
+        ======================================== */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 1.5rem 0;
+            transition: all 0.4s ease;
+        }
+
+        .header.scrolled {
+            background: rgba(65, 0, 8, 0.97);
+            backdrop-filter: blur(10px);
+            padding: 1rem 0;
+            box-shadow: 0 1px 0 rgba(201, 168, 76, 0.2);
+        }
+
+        .header__inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header__logo {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            font-weight: 500;
+            color: var(--bege);
+            letter-spacing: 0.05em;
+            text-shadow: var(--text-shadow-light);
+            transition: color 0.4s ease;
+        }
+
+        .header__nav {
+            display: flex;
+            gap: 2.5rem;
+        }
+
+        .header__link {
+            font-size: 0.85rem;
+            font-weight: 400;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--bege);
+            opacity: 0.9;
+            transition: all 0.3s ease;
+        }
+
+        .header__link:hover {
+            opacity: 1;
+            color: var(--dourado);
+        }
+
+        @media (max-width: 768px) {
+            .header__nav {
+                display: none;
+            }
+        }
+
+        /* ========================================
+           HERO
+        ======================================== */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            background: var(--bordeaux);
+            overflow: hidden;
+            padding-bottom: 8vh;
+        }
+
+        .hero__bg {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+        }
+
+        .hero__bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+            transition: transform 0.1s ease-out;
+        }
+
+        .hero__overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                to bottom,
+                rgba(114, 47, 55, 0.1) 0%,
+                rgba(114, 47, 55, 0.3) 40%,
+                rgba(114, 47, 55, 0.7) 70%,
+                rgba(76, 7, 15, 0.95) 100%
+            );
+            z-index: 2;
+        }
+
+        .hero__content {
+            position: relative;
+            z-index: 3;
+            text-align: center;
+            color: var(--branco);
+            padding: 0 1.5rem;
+            max-width: 900px;
+            margin-bottom: 2rem;
+        }
+
+        .hero__scroll {
+            position: absolute;
+            bottom: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 3;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--branco);
+            opacity: 0.7;
+            font-size: 0.7rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            animation: float 2s ease-in-out infinite;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 25px;
+            background: linear-gradient(
+                to bottom,
+                transparent 0%,
+                var(--bege) 100%
+            );
+            z-index: 4;
+            pointer-events: none;
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                padding-bottom: 6vh;
+            }
+            
+            .hero__content {
+                margin-bottom: 1rem;
+            }
+        }
+
+        /* ========================================
+           SEÇÃO: SOBRE
+        ======================================== */
+        .sobre {
+            position: relative;
+            padding: var(--section-padding) 0;
+            padding-bottom: calc(var(--section-padding) + 120px);
+            background: var(--bege);
+        }
+
+        .sobre::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 200px;
+            background: linear-gradient(
+                to bottom,
+                transparent 0%,
+                var(--bordeaux-dark) 100%
+            );
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .sobre__grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .sobre__content {
+            order: 1;
+        }
+
+        .sobre__image {
+            order: 2;
+            position: relative;
+        }
+
+        .sobre__image img {
+            width: 100%;
+            aspect-ratio: 3/4;
+            object-fit: cover;
+            object-position: center top;
+            border: 1px solid rgba(114, 47, 55, 0.1);
+        }
+
+        .sobre__image::after {
+            content: '';
+            position: absolute;
+            top: 1.5rem;
+            left: 1.5rem;
+            right: -1.5rem;
+            bottom: -1.5rem;
+            border: 1px solid var(--dourado);
+            z-index: -1;
+        }
+
+        .sobre__eyebrow {
+            display: inline-block;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--bordeaux);
+            background: rgba(114, 47, 55, 0.1);
+            border: 1px solid rgba(114, 47, 55, 0.25);
+            padding: 0.6rem 1.5rem;
+            border-radius: 2rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .sobre__title {
+            color: var(--bordeaux);
+            text-shadow: none;
+            margin-bottom: 2rem;
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 500;
+        }
+
+        .sobre__text {
+            color: var(--preto);
+            opacity: 1;
+            margin-bottom: 1.5rem;
+            font-size: clamp(1rem, 1.5vw, 1.15rem);
+            font-weight: 400;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 900px) {
+            .sobre__grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            
+            .sobre__content {
+                order: 2;
+                text-align: center;
+            }
+            
+            .sobre__image {
+                order: 1;
+                max-width: 400px;
+                margin: 0 auto;
+            }
+            
+            .sobre__image img {
+                aspect-ratio: 3/4;
+                object-position: center 20%;
+            }
+            
+            .sobre__image::after {
+                top: 1rem;
+                left: 1rem;
+                right: -1rem;
+                bottom: -1rem;
+            }
+            
+            .sobre__text {
+                max-width: 100%;
+                margin-left: auto;
+                margin-right: auto;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .sobre {
+                padding: 3rem 0;
+                padding-bottom: calc(3rem + 100px);
+            }
+            
+            .sobre__grid {
+                gap: 2rem;
+            }
+            
+            .sobre__image {
+                max-width: 320px;
+            }
+            
+            .sobre__image::after {
+                display: none;
+            }
+            
+            .sobre__image img {
+                aspect-ratio: 3/4;
+                object-position: center 15%;
+                border-radius: 0.5rem;
+            }
+            
+            .sobre__content {
+                padding: 0 0.5rem;
+            }
+            
+            .sobre__title {
+                font-size: 1.75rem;
+                margin-bottom: 1.5rem;
+                font-weight: 500;
+            }
+            
+            .sobre__text {
+                font-size: 1rem;
+                margin-bottom: 1rem;
+                font-weight: 400;
+            }
+            
+            .sobre__eyebrow {
+                font-size: 0.7rem;
+                font-weight: 600;
+                padding: 0.5rem 1rem;
+            }
+        }
+
+        /* ========================================
+           SEÇÃO: SERVIÇOS
+        ======================================== */
+        .servicos {
+            position: relative;
+            padding: var(--section-padding) 0;
+            padding-bottom: calc(var(--section-padding) + 120px);
+            background: var(--bordeaux-dark);
+        }
+
+        .servicos::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 200px;
+            background: linear-gradient(
+                to bottom,
+                transparent 0%,
+                var(--bordeaux) 100%
+            );
+            z-index: 3;
+            pointer-events: none;
+        }
+
+        .servicos__header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .servicos__eyebrow {
+            display: inline-block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--dourado);
+            background: rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            padding: 0.6rem 1.5rem;
+            border-radius: 2rem;
+            margin-bottom: 1.5rem;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .servicos__title {
+            color: var(--branco);
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 500;
+            line-height: 1.2;
+            text-shadow: 
+                0 2px 8px rgba(0, 0, 0, 0.5),
+                0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .servicos__grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+        }
+
+        .servico-card {
+            position: relative;
+            padding: 3.5rem 2.5rem;
+            min-height: 550px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            overflow: hidden;
+            border: 1px solid rgba(212, 175, 55, 0.496);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .servico-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-size: cover;
+            background-position: center;
+            z-index: 1;
+            transition: transform 0.6s ease;
+        }
+
+        .servico-card:hover::before {
+            transform: scale(1.05);
+        }
+
+        .servico-card--tatuagem::before {
+            background-image: url('https://i.postimg.cc/zf4ZX298/20230306-194945.jpg');
+        }
+
+        .servico-card--liberacao::before {
+            background-image: url('https://i.postimg.cc/d0bpKkyt/20240317-102005.jpg');
+        }
+
+        .servico-card::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                to top,
+                rgba(70, 0, 9, 0.98) 0%,
+                rgba(85, 7, 15, 0.724) 30%,
+                rgba(119, 7, 22, 0.72) 60%,
+                rgba(83, 0, 10, 0.558) 100%
+            );
+            z-index: 2;
+        }
+
+        .servico-card:hover {
+            border-color: var(--dourado);
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+            transform: translateY(-8px) scale(1.02);
+        }
+
+        .servico-card__conteudo {
+            position: relative;
+            z-index: 3;
+        }
+
+        .servico-card__numero {
+            font-family: var(--font-serif);
+            font-size: 4rem;
+            font-weight: 300;
+            color: var(--dourado);
+            opacity: 0.5;
+            line-height: 1;
+            margin-bottom: 1rem;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .servico-card__title {
+            font-size: clamp(1.75rem, 3vw, 2.25rem);
+            font-weight: 500;
+            color: var(--branco);
+            margin-bottom: 1rem;
+            text-shadow: 
+                0 2px 8px rgba(0, 0, 0, 0.6),
+                0 4px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        .servico-card__desc {
+            color: rgba(255, 254, 252, 0.9);
+            margin-bottom: 1.5rem;
+            font-size: 1rem;
+            font-weight: 400;
+            line-height: 1.7;
+            text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+        }
+
+        .servico-card__lista {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .servico-card__lista li {
+            position: relative;
+            padding-left: 1.5rem;
+            color: rgba(245, 240, 230, 0.9);
+            font-size: 0.95rem;
+            font-weight: 400;
+            margin-bottom: 0.6rem;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+        }
+
+        .servico-card__lista li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.6em;
+            width: 8px;
+            height: 2px;
+            background: var(--dourado);
+        }
+
+        @media (max-width: 900px) {
+            .servicos__grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .servico-card {
+                min-height: 500px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .servicos {
+                padding: 3rem 0;
+                padding-bottom: calc(3rem + 100px);
+            }
+            
+            .servicos__header {
+                margin-bottom: 2.5rem;
+            }
+            
+            .servicos__title {
+                font-size: 2rem;
+            }
+            
+            .servico-card {
+                min-height: 450px;
+                padding: 2rem 1.5rem;
+            }
+            
+            .servico-card__numero {
+                font-size: 3rem;
+            }
+            
+            .servico-card__title {
+                font-size: 1.5rem;
+            }
+            
+            .servico-card__desc {
+                font-size: 0.95rem;
+            }
+            
+            .servico-card__lista li {
+                font-size: 0.9rem;
+            }
+        }
+
+        /* ========================================
+           SEÇÃO: PARA QUEM É
+        ======================================== */
+        .para-quem {
+            position: relative;
+            padding: var(--section-padding) 0;
+            padding-bottom: calc(var(--section-padding) + 100px);
+            background: var(--bordeaux);
+        }
+
+        .para-quem::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 200px;
+            background: linear-gradient(
+                to bottom,
+                transparent 0%,
+                var(--bege) 100%
+            );
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .para-quem__grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .para-quem__eyebrow {
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--dourado);
+            margin-bottom: 1rem;
+        }
+
+        .para-quem__title {
+            color: var(--bege);
+            margin-bottom: 2rem;
+        }
+
+        .para-quem__lista {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .para-quem__lista li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: var(--bege);
+            opacity: 0.9;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+        }
+
+        .para-quem__lista li::before {
+            content: '◆';
+            position: absolute;
+            left: 0;
+            color: var(--dourado);
+            font-size: 0.5rem;
+            top: 0.4em;
+        }
+
+        .para-quem__destaque {
+            font-family: var(--font-serif);
+            font-size: 1.25rem;
+            color: var(--dourado);
+            border-left: 2px solid var(--dourado);
+            padding: 1rem 1.5rem;
+            margin-top: 2rem;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 0 0.5rem 0.5rem 0;
+            text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+        }
+
+        .para-quem__image img {
+            width: 100%;
+            aspect-ratio: 3/4;
+            object-fit: cover;
+            border: 1px solid rgba(201, 168, 76, 0.3);
+        }
+
+        @media (max-width: 900px) {
+            .para-quem__grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            
+            .para-quem__image {
+                order: -1;
+                max-width: 400px;
+                margin: 0 auto;
+            }
+        }
+
+        /* ========================================
+           SEÇÃO: GALERIA (UNIFICADO)
+        ======================================== */
+        .galeria {
+            position: relative;
+            padding: var(--section-padding) 0;
+            padding-bottom: calc(var(--section-padding) + 120px);
+            background: var(--bege);
+        }
+
+        .galeria::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 200px;
+            background: linear-gradient(
+                to bottom,
+                transparent 0%,
+                var(--bordeaux-dark) 100%
+            );
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .galeria__header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .galeria__eyebrow {
+            display: inline-block;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--bordeaux);
+            background: rgba(114, 47, 55, 0.08);
+            border: 1px solid rgba(114, 47, 55, 0.2);
+            padding: 0.5rem 1.25rem;
+            border-radius: 2rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .galeria__title {
+            color: var(--bordeaux);
+            text-shadow: none;
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 500;
+        }
+
+        .galeria__title em {
+            font-style: italic;
+        }
+
+        .galeria__grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .galeria__item {
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            border: 1px solid rgba(114, 47, 55, 0.1);
+            transition: all 0.4s ease;
+        }
+
+        .galeria__item:hover {
+            border-color: var(--dourado);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .galeria__item img {
+            width: 100%;
+            aspect-ratio: 1/1;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .galeria__item:hover img {
+            transform: scale(1.08);
+        }
+
+        /* CORRIGIDO: Apenas uma versão do ícone */
+        .galeria__item::before {
+            content: '+';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0);
+            font-size: 3rem;
+            font-weight: 300;
+            color: var(--branco);
+            background: rgba(114, 47, 55, 0.8);
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: all 0.3s ease;
+            z-index: 2;
+            line-height: 1;
+            padding-bottom: 5px;
+        }
+
+        .galeria__item:hover::before {
+            transform: translate(-50%, -50%) scale(1);
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .galeria__grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 0.75rem;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .galeria__grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 0.75rem;
+            }
+            
+            .galeria__item::before {
+                width: 50px;
+                height: 50px;
+                font-size: 2rem;
+            }
+        }
+
+        /* ========================================
+           LIGHTBOX (UNIFICADO - SEM DUPLICAÇÃO)
+        ======================================== */
+        .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 10000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .lightbox.aberto {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .lightbox__overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.95);
+            cursor: pointer;
+        }
+
+        .lightbox__conteudo {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 90%;
+            max-width: 800px;
+            max-height: 90vh;
+        }
+
+        .lightbox__img {
+            max-width: 100%;
+            max-height: 80vh;
+            object-fit: contain;
+            border: 3px solid var(--dourado);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+            opacity: 0;
+            transform: scale(0.9);
+            transition: all 0.3s ease;
+        }
+
+        .lightbox.aberto .lightbox__img {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .lightbox__fechar {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: transparent;
+            border: 2px solid rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+            color: var(--branco);
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            z-index: 10;
+        }
+
+        .lightbox__fechar:hover {
+            background: var(--dourado);
+            border-color: var(--dourado);
+            color: var(--preto);
+        }
+
+        .lightbox__nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.5);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            color: var(--branco);
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            z-index: 10;
+        }
+
+        .lightbox__nav:hover {
+            background: var(--dourado);
+            border-color: var(--dourado);
+            color: var(--preto);
+        }
+
+        .lightbox__nav--prev {
+            left: 20px;
+        }
+
+        .lightbox__nav--next {
+            right: 20px;
+        }
+
+        .lightbox__contador {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            font-family: var(--font-sans);
+            z-index: 10;
+        }
+
+        @media (max-width: 600px) {
+            .lightbox__fechar {
+                top: 10px;
+                right: 10px;
+                width: 40px;
+                height: 40px;
+                font-size: 1.2rem;
+            }
+            
+            .lightbox__nav {
+                width: 40px;
+                height: 40px;
+                font-size: 1.2rem;
+            }
+            
+            .lightbox__nav--prev {
+                left: 10px;
+            }
+            
+            .lightbox__nav--next {
+                right: 10px;
+            }
+        }
+
+        /* ========================================
+           SEÇÃO: DEPOIMENTOS
+        ======================================== */
+        .depoimentos {
+            position: relative;
+            padding: var(--section-padding) 0;
+            padding-bottom: calc(var(--section-padding) + 100px);
+            background: var(--bordeaux-dark);
+        }
+
+.depoimentos::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 200px;
+    background: linear-gradient(
+        to bottom,
+        transparent 0%,
+        rgba(77, 5, 15, 0.5) 40%,
+        var(--bege) 100%
+    );
+    z-index: 2;
+    pointer-events: none;
+}
+
+        .depoimentos__header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .depoimentos__eyebrow {
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--dourado);
+            margin-bottom: 1rem;
+        }
+
+        .depoimentos__title {
+            color: var(--bege);
+        }
+
+        .depoimentos__carrossel {
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+            margin: 0 -1.5rem;
+            padding: 0 1.5rem;
+        }
+
+        .depoimentos__carrossel::-webkit-scrollbar {
+            display: none;
+        }
+
+        .depoimentos__track {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .depoimento-video {
+            flex: 0 0 280px;
+            scroll-snap-align: start;
+        }
+
+        .depoimento-video__wrapper {
+            position: relative;
+            padding-top: 177.78%;
+            background: var(--preto);
+            border: 1px solid rgba(201, 168, 76, 0.2);
+            overflow: hidden;
+        }
+
+        .depoimento-video__wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        @media (min-width: 900px) {
+            .depoimentos__carrossel {
+                overflow: visible;
+                margin: 0;
+                padding: 0;
+            }
+            
+            .depoimentos__track {
+                justify-content: center;
+            }
+            
+            .depoimento-video {
+                flex: 0 0 260px;
+            }
+        }
+
+/* ========================================
+   CTA INTERMEDIÁRIO (SEM CAIXA - ELEGANTE)
+======================================== */
+.cta-mid {
+    position: relative;
+    padding: var(--section-padding) 0;
+    padding-top: calc(var(--section-padding) + 60px);
+    padding-bottom: calc(var(--section-padding) + 40px);
+    min-height: 60vh;
+    display: flex;
+    align-items: flex-end; /* Conteúdo embaixo */
+    justify-content: center;
+    overflow: visible;
+    background: var(--bordeaux);
+}
+
+
+/* Degradê inferior */
+.cta-mid::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 10px;
+    background: linear-gradient(
+        to bottom,
+        transparent 0%,
+        rgba(77, 5, 15, 0.5) 40%,
+        var(--bege) 100%
+    );
+    z-index: 5;
+    pointer-events: none;
+}
+
+.cta-mid__bg {
+    position: absolute;
+    top: 100px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+}
+
+.cta-mid__bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%; /* Foca no rosto */
+}
+
+.cta-mid__overlay {
+    position: absolute;
+    top: 100px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(114, 47, 55, 0.4) 0%,
+        rgba(114, 47, 55, 0.5) 40%,
+        rgba(77, 5, 15, 0.85) 100%
+    );
+    z-index: 2;
+}
+
+/* ========================================
+   CONTEÚDO SEM CAIXA - ELEGANTE
+======================================== */
+.cta-mid__content {
+    position: absolute; /* MUDOU de relative para absolute */
+    bottom: 60px; /* Distância do fundo - ajuste esse valor */
+    left: %;
+    transform: translateX(-50%);
+    z-index: 3;
+    text-align: center;
+    padding: 2rem;
+    max-width: 700px;
+    width: 90%;
+    
+    /* SEM CAIXA */
+    background: none;
+    border: none;
+    border-radius: 0;
+    backdrop-filter: none;
+}
+.cta-mid__title {
+    color: var(--branco);
+    font-size: clamp(2rem, 5vw, 3.5rem); /* Título maior */
+    font-weight: 400;
+    line-height: 1.2;
+    margin-bottom: 2.5rem;
+    
+    /* SOMBRA FORTE E ELEGANTE */
+    text-shadow: 
+        0 2px 4px rgba(0, 0, 0, 0.9),
+        0 4px 8px rgba(0, 0, 0, 0.8),
+        0 8px 16px rgba(0, 0, 0, 0.6),
+        0 16px 32px rgba(0, 0, 0, 0.4),
+        0 0 60px rgba(0, 0, 0, 0.5);
+}
+
+.cta-mid__title em {
+    font-style: italic;
+    color: var(--dourado);
+    text-shadow: 
+        0 2px 4px rgba(0, 0, 0, 0.9),
+        0 4px 8px rgba(23, 23, 23, 0.8),
+        0 8px 16px rgba(0, 0, 0, 0),
+        0 0 30px rgba(201, 168, 76, 0.736),
+        0 0 60px rgba(220, 170, 32, 0.598);
+    
+    /* Mantém o brilho animado */
+    background: linear-gradient(
+        90deg,
+        var(--dourado) 0%,
+        var(--dourado-light) 55%,
+        var(--dourado) 80%,
+        var(--dourado-light) 95%,
+        var(--dourado) 100%
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmer 3s linear infinite;
+    
+    /* Sombra especial para texto com gradient */
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0))
+            drop-shadow(0 4px 8px rgba(0, 0, 0, 0));
+}
+
+/* Botão com destaque maior */
+.cta-mid__content .btn--primary {
+    padding: 1.25rem 3rem;
+    font-size: 0.9rem;
+    box-shadow: 
+        0 4px 15px rgba(255, 255, 255, 0),
+        0 8px 30px rgba(0, 0, 0, 0);
+    border: 1px solid rgba(255, 255, 255, 0);
+}
+
+.cta-mid__content .btn--primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 
+        0 6px 20px rgba(255, 207, 76, 0.6),
+        0 12px 40px rgba(73, 72, 72, 0.608);
+}
+
+/* ========================================
+   RESPONSIVO
+======================================== */
+@media (max-width: 768px) {
+    .cta-mid {
+        min-height: 50vh;
+        padding-top: 4rem;
+        padding-bottom: 3rem;
+    }
+    
+    .cta-mid__bg {
+        top: 80px;
+    }
+    
+    .cta-mid__overlay {
+        top: 80px;
+    }
+    
+    .cta-mid__content {
+        padding: 1.5rem;
+        margin-bottom: 3rem;
+    }
+    
+    .cta-mid__title {
+        font-size: 1.75rem;
+        margin-bottom: 2rem;
+    }
+    
+    .cta-mid__content .btn--primary {
+        padding: 1rem 2rem;
+        width: 100%;
+        max-width: 280px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cta-mid {
+        min-height: 45vh;
+    }
+    
+    .cta-mid__content {
+        margin-bottom: 2.5rem;
+    }
+    
+    .cta-mid__title {
+        font-size: 1.5rem;
+    }
+}
+        /* ========================================
+           SEÇÃO: FAQ
+        ======================================== */
+        .faq {
+            position: relative;
+            padding: var(--section-padding) 0;
+            padding-bottom: calc(var(--section-padding) + 100px);
+            background: var(--bege);
+        }
+
+        .faq::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 200px;
+            background: linear-gradient(
+                to bottom,
+                transparent 0%,
+                var(--bordeaux-dark) 100%
+            );
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .faq__header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .faq__eyebrow {
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--dourado);
+            margin-bottom: 1rem;
+        }
+
+        .faq__title {
+            color: var(--bordeaux);
+            text-shadow: none;
+        }
+
+        .faq__title em {
+            font-style: italic;
+        }
+
+        .faq__lista {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+
+        .faq__item {
+            border-bottom: 1px solid rgba(114, 47, 55, 0.15);
+        }
+
+        .faq__pergunta {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.5rem 0;
+            background: none;
+            border: none;
+            cursor: pointer;
+            text-align: left;
+            font-family: var(--font-serif);
+            font-size: clamp(1.1rem, 2vw, 1.25rem);
+            color: var(--bordeaux);
+            transition: color 0.3s ease;
+        }
+
+        .faq__pergunta:hover {
+            color: var(--dourado);
+        }
+
+        .faq__icon {
+            flex-shrink: 0;
+            width: 20px;
+            height: 20px;
+            color: var(--dourado);
+            transition: transform 0.3s ease;
+        }
+
+        .faq__item.ativo .faq__icon {
+            transform: rotate(45deg);
+        }
+
+        .faq__resposta {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+        }
+
+        .faq__item.ativo .faq__resposta {
+            max-height: 300px;
+            padding-bottom: 1.5rem;
+        }
+
+        .faq__resposta p {
+            color: var(--preto);
+            opacity: 0.8;
+            font-size: 0.95rem;
+            line-height: 1.8;
+        }
+
+        /* ========================================
+           CTA FINAL
+        ======================================== */
+        .cta-final {
+            position: relative;
+            padding: var(--section-padding) 0;
+            padding-bottom: calc(var(--section-padding) + 100px);
+            background: linear-gradient(135deg, var(--bordeaux-dark) 0%, var(--bordeaux) 100%);
+        }
+
+        .cta-final::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 150px;
+            background: linear-gradient(
+                to bottom,
+                transparent 0%,
+                var(--preto) 100%
+            );
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .cta-final__content {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .cta-final__eyebrow {
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--dourado);
+            margin-bottom: 1rem;
+        }
+
+        .cta-final__title {
+            color: var(--branco);
+            margin-bottom: 1.5rem;
+        }
+
+        .cta-final__texto {
+            color: rgba(255, 255, 255, 0.9);
+            font-family: var(--font-serif);
+            font-size: 1.15rem;
+            font-style: italic;
+            margin-bottom: 2.5rem;
+            padding: 0.75rem 1.5rem;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 0.5rem;
+            display: inline-block;
+            text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+        }
+
+        /* ========================================
+           FOOTER
+        ======================================== */
+        .footer {
+            padding: 3rem 0 2rem;
+            background: var(--preto);
+        }
+
+        .footer__inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer__logo {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            color: var(--branco);
+            letter-spacing: 0.05em;
+        }
+
+        .footer__tagline {
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.5);
+            margin-top: 0.25rem;
+        }
+
+        .footer__social {
+            display: flex;
+            gap: 1.25rem;
+        }
+
+        .footer__social a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            color: var(--branco);
+            transition: all 0.3s ease;
+        }
+
+        .footer__social a:hover {
+            border-color: var(--dourado);
+            color: var(--dourado);
+        }
+
+        .footer__social svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        .footer__bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 1.5rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .footer__copy {
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.4);
+        }
+
+        .footer__credito {
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.4);
+        }
+
+        .footer__credito a {
+            color: var(--dourado);
+            transition: opacity 0.3s ease;
+        }
+
+        .footer__credito a:hover {
+            opacity: 0.8;
+        }
+
+        @media (max-width: 600px) {
+            .footer__inner {
+                flex-direction: column;
+                text-align: center;
+                gap: 1.5rem;
+            }
+            
+            .footer__bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        /* ========================================
+           BOTÃO CTA FIXO (MOBILE)
+        ======================================== */
+        .cta-fixo {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 900;
+            padding: 1rem;
+            background: linear-gradient(to top, var(--bordeaux) 80%, transparent);
+            transform: translateY(100%);
+            opacity: 0;
+            transition: all 0.4s ease;
+            pointer-events: none;
+        }
+
+        .cta-fixo.visivel {
+            transform: translateY(0);
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        .cta-fixo__btn {
+            width: 100%;
+            padding: 1rem 2rem;
+            background: var(--dourado);
+            color: var(--preto);
+            font-family: var(--font-sans);
+            font-size: 0.9rem;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.3);
+            transition: background 0.3s ease;
+        }
+
+        .cta-fixo__btn:hover {
+            background: var(--dourado-light);
+        }
+
+        @media (min-width: 769px) {
+            .cta-fixo {
+                display: none;
+            }
+        }
+
+        /* ========================================
+           MODAL
+        ======================================== */
+        .modal {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.4s ease;
+        }
+
+        .modal.aberto {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal__overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(26, 26, 26, 0.9);
+            backdrop-filter: blur(5px);
+        }
+
+        .modal__container {
+            position: relative;
+            width: 100%;
+            max-width: 500px;
+            max-height: 90vh;
+            background: var(--bege);
+            border: 1px solid rgba(201, 168, 76, 0.3);
+            overflow-y: auto;
+            transform: translateY(20px) scale(0.98);
+            transition: transform 0.4s ease;
+        }
+
+        .modal.aberto .modal__container {
+            transform: translateY(0) scale(1);
+        }
+
+        .modal__fechar {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: none;
+            border: 1px solid rgba(114, 47, 55, 0.2);
+            color: var(--bordeaux);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            z-index: 10;
+        }
+
+        .modal__fechar:hover {
+            border-color: var(--bordeaux);
+            background: var(--bordeaux);
+            color: var(--branco);
+        }
+
+        .modal__fechar svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        .modal__title {
+            padding: 2rem 2rem 1rem;
+            font-size: 1.5rem;
+            color: var(--bordeaux);
+            text-align: center;
+            text-shadow: none;
+        }
+
+        .modal__content {
+            padding: 0 2rem 2rem;
+            min-height: 300px;
+        }
+
+        .modal__spinner {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            padding: 3rem 0;
+            color: var(--bordeaux);
+        }
+
+        .spinner {
+            width: 40px;
+            height: 40px;
+            border: 2px solid rgba(114, 47, 55, 0.2);
+            border-top-color: var(--bordeaux);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .modal__spinner p {
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+
+        .modal__form {
+            display: none;
+        }
+
+        .modal__form.carregado {
+            display: block;
+        }
+
+        .modal__fallback {
+            text-align: center;
+            padding: 2rem 0;
+        }
+
+        .modal__fallback p {
+            margin-bottom: 1.5rem;
+            color: var(--preto);
+            opacity: 0.7;
+        }
+
+        .modal__form iframe {
+            width: 100% !important;
+            min-height: 400px;
+            border: none !important;
+        }
+
+        /* ========================================
+           ANIMAÇÕES
+        ======================================== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes shimmer {
+            0% { background-position: -200% center; }
+            100% { background-position: 200% center; }
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(-10px); }
+        }
+
+        .hero__eyebrow {
+            animation: fadeInUp 0.8s ease-out 0.2s both;
+        }
+
+        .hero__title {
+            animation: fadeInUp 0.8s ease-out 0.4s both;
+        }
+
+        .hero__subtitle {
+            animation: fadeInUp 0.8s ease-out 0.6s both;
+        }
+
+        .hero__content .btn {
+            animation: fadeInUp 0.8s ease-out 0.8s both, pulse 2s ease-in-out 2s infinite;
+        }
+
+        .hero__scroll {
+            animation: fadeIn 1s ease-out 1.2s both;
+        }
+
+        /* ========================================
+   DIVISOR ORNAMENTAL
+======================================== */
+.divisor-ornamental {
+    position: relative;
+    width: 100%;
+    padding: 2rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    background: var(--bordeaux);
+    z-index: 10;
+}
+
+.divisor-ornamental__linha {
+    width: 100%;
+    max-width: 200px;
+    height: 1px;
+    background: linear-gradient(
+        to right,
+        transparent 0%,
+        var(--dourado) 100%
+    );
+}
+
+.divisor-ornamental__linha:last-child {
+    background: linear-gradient(
+        to left,
+        transparent 0%,
+        var(--dourado) 100%
+    );
+}
+
+.divisor-ornamental__simbolo {
+    color: var(--dourado);
+    font-size: 1rem;
+    text-shadow: 0 0 10px rgba(201, 168, 76, 0.5);
+}
+
+/* ========================================
+   CORREÇÃO FORÇADA - CTA MID TÍTULO
+======================================== */
+.cta-mid__title {
+    color: #dcc9c9 !important;
+    text-shadow: 
+        0 2px 4px rgba(0, 0, 0, 1),
+        0 4px 8px rgba(0, 0, 0, 0.9),
+        0 8px 16px rgba(0, 0, 0, 0.8),
+        0 16px 32px rgba(0, 0, 0, 0.6) !important;
+}
+
+.cta-mid__title em {
+    font-style: italic !important;
+    color: #a57f00a3 !important;
+    background: none !important;
+    -webkit-background-clip: unset !important;
+    background-clip: unset !important;
+    -webkit-text-fill-color: #d4af37 !important;
+    filter: none !important;
+    animation: none !important;
+    text-shadow: 
+        0 0 15px rgba(255, 196, 0, 0.251),
+        0 0 30px rgba(212, 175, 55, 0.8),
+        0 2px 4px rgba(0, 0, 0, 1),
+        0 4px 8px rgba(0, 0, 0, 0.9) !important;
+}
+
+/* ========================================
+   CTA DENTRO DOS DEPOIMENTOS
+======================================== */
+.depoimentos__cta {
+    text-align: center;
+    margin-top: 4rem;
+    padding-top: 3rem;
+    border-top: 1px solid rgba(201, 168, 76, 0.2);
+}
+
+.depoimentos__cta-title {
+    font-family: var(--font-serif);
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    font-weight: 400;
+    color: var(--bege);
+    margin-bottom: 2rem;
+    line-height: 1.3;
+    text-shadow: 
+        0 2px 4px rgba(0, 0, 0, 0.5),
+        0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.depoimentos__cta-title em {
+    font-style: italic;
+    color: var(--dourado);
+    text-shadow: 
+        0 0 20px rgba(201, 168, 76, 0.5),
+        0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.depoimentos__cta .btn--primary {
+    padding: 1.25rem 3.5rem;
+    font-size: 0.95rem;
+    letter-spacing: 0.2em;
+    box-shadow: 
+        0 4px 20px rgba(201, 168, 76, 0.5),
+        0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.depoimentos__cta .btn--primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 
+        0 8px 30px rgba(201, 168, 76, 0.6),
+        0 12px 40px rgba(0, 0, 0, 0.4);
+}
+
+@media (max-width: 768px) {
+    .depoimentos__cta {
+        margin-top: 3rem;
+        padding-top: 2.5rem;
+    }
+    
+    .depoimentos__cta-title {
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .depoimentos__cta .btn--primary {
+        padding: 1rem 2.5rem;
+        font-size: 0.85rem;
+        width: 100%;
+        max-width: 280px;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <!-- Barra de Progresso -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Lightbox - MOVIDO PARA ANTES DO SCRIPT -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox__overlay" onclick="fecharLightbox()"></div>
+        
+        <button class="lightbox__fechar" onclick="fecharLightbox()" aria-label="Fechar">
+            ✕
+        </button>
+        
+        <button class="lightbox__nav lightbox__nav--prev" onclick="navegarLightbox(-1)" aria-label="Anterior">
+            ‹
+        </button>
+        
+        <div class="lightbox__conteudo">
+            <img class="lightbox__img" id="lightboxImg" src="" alt="Tatuagem sistêmica">
+        </div>
+        
+        <button class="lightbox__nav lightbox__nav--next" onclick="navegarLightbox(1)" aria-label="Próxima">
+            ›
+        </button>
+        
+        <p class="lightbox__contador" id="lightboxContador">1 / 3</p>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="#" class="header__logo">Carol Costa</a>
+                <nav class="header__nav">
+                    <a href="#sobre" class="header__link">Sobre</a>
+                    <a href="#servicos" class="header__link">Serviços</a>
+                    <a href="#depoimentos" class="header__link">Depoimentos</a>
+                    <a href="#faq" class="header__link">FAQ</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero__bg">
+            <img 
+                src="https://i.postimg.cc/3NGpfQfx/1767438076797-019b8384-3fb7-7a6d-bbf2-e7b460ac296a.png" 
+                alt="Carol Costa — Tatuagem Sistêmica e Liberação Emocional"
+                loading="eager"
+            >
+        </div>
+        <div class="hero__overlay"></div>
+        
+        <div class="hero__content">
+            <p class="hero__eyebrow">Tatuagem Sistêmica & Liberação Emocional</p>
+            <h1 class="hero__title">Você pode ter <em>tudo.</em></h1>
+            <p class="hero__subtitle">
+                Não começou em você. Mas pode acabar em você.<br>
+                Transforme sua história em marca de poder.
+            </p>
+            <button class="btn btn--primary" id="ctaHero" aria-label="Abrir formulário de agendamento">
+                Quero Agendar
+            </button>
+        </div>
+        
+        <div class="hero__scroll">
+            <span></span>
+            Explore
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section class="sobre" id="sobre">
+        <div class="container">
+            <div class="sobre__grid">
+                <div class="sobre__content reveal">
+                    <p class="sobre__eyebrow">Quem sou</p>
+                    <h2 class="sobre__title">Carol Costa</h2>
+                    <p class="sobre__text">
+                        Mentora de desenvolvimento pessoal e tatuadora sistêmica. Combino constelação familiar, rituais simbólicos e tatuagem como rito de passagem.
+                    </p>
+                    <p class="sobre__text">
+                        Meu trabalho é para mulheres que desejam fechar ciclos, ressignificar sua história familiar e recuperar seu lugar — com profundidade, presença e responsabilidade.
+                    </p>
+                    <p class="sobre__text">
+                        Não ofereço soluções rápidas. Ofereço transformação real.
+                    </p>
+                </div>
+                <div class="sobre__image reveal">
+                    <img 
+                        src="https://i.postimg.cc/fLRZ1HgG/IMG_8769_Aprimorado_NR.jpg" 
+                        alt="Carol Costa com cartas sistêmicas"
+                        loading="lazy"
+                    >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section class="servicos" id="servicos">
+        <div class="container">
+            <div class="servicos__header reveal">
+                <p class="servicos__eyebrow">Caminhos de transformação</p>
+                <h2 class="servicos__title">Dois processos,<br><em>uma entrega:</em> você inteira.</h2>
+            </div>
+            
+            <div class="servicos__grid">
+                <!-- Card 1: Tatuagem Sistêmica -->
+                <article class="servico-card servico-card--tatuagem reveal">
+                    <div class="servico-card__conteudo">
+                        <div class="servico-card__numero">01</div>
+                        <h3 class="servico-card__title">Tatuagem Sistêmica</h3>
+                        <p class="servico-card__desc">
+                            Mais do que arte na pele — um rito de passagem. Cada traço carrega a força dos seus ancestrais e a intenção do seu recomeço.
+                        </p>
+                        <ul class="servico-card__lista">
+                            <li>Consultoria sistêmica profunda</li>
+                            <li>Constelação familiar</li>
+                            <li>Tatuagem com arquétipos estratégicos</li>
+                            <li>Ancoragem de alto impacto emocional</li>
+                        </ul>
+                        <button class="btn btn--primary" onclick="abrirModal()">
+                            Quero Agendar
+                        </button>
+                    </div>
+                </article>
+                
+                <!-- Card 2: Liberação Sistêmica -->
+                <article class="servico-card servico-card--liberacao reveal">
+                    <div class="servico-card__conteudo">
+                        <div class="servico-card__numero">02</div>
+                        <h3 class="servico-card__title">Liberação Sistêmica</h3>
+                        <p class="servico-card__desc">
+                            Um processo catártico de ressignificação. Liberte-se de padrões herdados e reconquiste sua relação com pai, mãe, infância e dinheiro.
+                        </p>
+                        <ul class="servico-card__lista">
+                            <li>Consultoria sistêmica</li>
+                            <li>Constelação familiar</li>
+                            <li>Processo de liberação emocional</li>
+                            <li>Ressignificação com propósito</li>
+                        </ul>
+                        <button class="btn btn--primary" onclick="abrirModal()">
+                            Quero Agendar
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Para Quem É -->
+    <section class="para-quem" id="para-quem">
+        <div class="container">
+            <div class="para-quem__grid">
+                <div class="para-quem__content reveal">
+                    <p class="para-quem__eyebrow">Para quem é</p>
+                    <h2 class="para-quem__title">Este trabalho é para você que...</h2>
+                    <ul class="para-quem__lista">
+                        <li>Sente que carrega pesos que não são seus</li>
+                        <li>Repete padrões familiares que deseja interromper</li>
+                        <li>Busca profundidade, não soluções rápidas</li>
+                        <li>Está pronta para fechar ciclos de verdade</li>
+                        <li>Quer ressignificar sua relação com sua história</li>
+                    </ul>
+                    <p class="para-quem__destaque">
+                        <em>"Se você chegou até aqui, talvez seja hora de retomar seu lugar."</em>
+                    </p>
+                </div>
+                <div class="para-quem__image reveal">
+                    <img 
+                        src="https://i.postimg.cc/rmwc7hP2/IMG_8789_Aprimorado_NR.jpg" 
+                        alt="Carol Costa em sessão de mentoria"
+                        loading="lazy"
+                    >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria -->
+    <section class="galeria" id="galeria">
+        <div class="container">
+            <div class="galeria__header reveal">
+                <p class="galeria__eyebrow">Tatuagem Sistêmica</p>
+                <h2 class="galeria__title">Marcas que <em>libertam</em></h2>
+            </div>
+            
+            <div class="galeria__grid reveal">
+                <figure class="galeria__item" onclick="abrirLightbox(0)">
+                    <img 
+                        src="https://i.postimg.cc/5tXyRGBW/TS1.jpg" 
+                        alt="Tatuagem sistêmica — símbolo de ancestralidade"
+                        loading="lazy"
+                    >
+                </figure>
+                <figure class="galeria__item" onclick="abrirLightbox(1)">
+                    <img 
+                        src="https://i.postimg.cc/mrPk5qQv/TS2.jpg" 
+                        alt="Tatuagem sistêmica — arquétipo de força"
+                        loading="lazy"
+                    >
+                </figure>
+                <figure class="galeria__item" onclick="abrirLightbox(2)">
+                    <img 
+                        src="https://i.postimg.cc/DzS0MDrV/TS3.jpg" 
+                        alt="Tatuagem sistêmica — rito de passagem"
+                        loading="lazy"
+                    >
+                </figure>
+            </div>
+        </div>
+    </section>
+
+<!-- Depoimentos -->
+<section class="depoimentos" id="depoimentos">
+    <div class="container">
+        <div class="depoimentos__header reveal">
+            <p class="depoimentos__eyebrow">Transformações reais</p>
+            <h2 class="depoimentos__title">O que elas dizem</h2>
+        </div>
+        
+        <div class="depoimentos__carrossel reveal">
+            <div class="depoimentos__track">
+                <div class="depoimento-video">
+                    <div class="depoimento-video__wrapper">
+                        <iframe 
+                            src="https://player.vimeo.com/video/1151136858?badge=0&autopause=0&player_id=0&app_id=58479" 
+                            frameborder="0" 
+                            allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media" 
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            title="Depoimento de transformação"
+                            loading="lazy"
+                        ></iframe>
+                    </div>
+                </div>
+                
+                <div class="depoimento-video">
+                    <div class="depoimento-video__wrapper">
+                        <iframe 
+                            src="https://player.vimeo.com/video/1151136808?badge=0&autopause=0&player_id=0&app_id=58479" 
+                            frameborder="0" 
+                            allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media" 
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            title="Depoimento de transformação"
+                            loading="lazy"
+                        ></iframe>
+                    </div>
+                </div>
+                
+                <div class="depoimento-video">
+                    <div class="depoimento-video__wrapper">
+                        <iframe 
+                            src="https://player.vimeo.com/video/1151138164?badge=0&autopause=0&player_id=0&app_id=58479" 
+                            frameborder="0" 
+                            allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media" 
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            title="Depoimento de transformação"
+                            loading="lazy"
+                        ></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- CTA DENTRO DOS DEPOIMENTOS -->
+        <div class="depoimentos__cta reveal">
+            <h3 class="depoimentos__cta-title">Seu processo começa<br>com <em>um alinhamento.</em></h3>
+            <button class="btn btn--primary" onclick="abrirModal()">
+                Quero Agendar
+            </button>
+        </div>
+    </div>
+</section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container container--narrow">
+            <div class="faq__header reveal">
+                <p class="faq__eyebrow">Dúvidas frequentes</p>
+                <h2 class="faq__title">Perguntas <em>& respostas</em></h2>
+            </div>
+            
+            <div class="faq__lista reveal">
+                <div class="faq__item">
+                    <button class="faq__pergunta" aria-expanded="false">
+                        <span>O que é Tatuagem Sistêmica?</span>
+                        <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 5v14M5 12h14"/>
+                        </svg>
+                    </button>
+                    <div class="faq__resposta">
+                        <p>É muito mais do que uma tatuagem comum. É um processo que combina consultoria sistêmica, constelação familiar e a criação de uma tatuagem personalizada com arquétipos estratégicos para sua história. O resultado é uma marca na pele que carrega significado profundo e funciona como ancoragem emocional de alta intensidade.</p>
+                    </div>
+                </div>
+                
+                <div class="faq__item">
+                    <button class="faq__pergunta" aria-expanded="false">
+                        <span>Como funciona a Liberação Sistêmica?</span>
+                        <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 5v14M5 12h14"/>
+                        </svg>
+                    </button>
+                    <div class="faq__resposta">
+                        <p>É um processo catártico de ressignificação que inclui consultoria sistêmica, constelação familiar e um trabalho profundo de liberação emocional. Juntas, trabalhamos padrões relacionados a pai, mãe, infância e dinheiro — ressignificando sua história com propósito e consciência.</p>
+                    </div>
+                </div>
+                
+                <div class="faq__item">
+                    <button class="faq__pergunta" aria-expanded="false">
+                        <span>Preciso ter feito constelação antes?</span>
+                        <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 5v14M5 12h14"/>
+                        </svg>
+                    </button>
+                    <div class="faq__resposta">
+                        <p>Não. O processo é completo e inclui a constelação sistêmica familiar. Você não precisa ter experiência prévia — apenas a disposição de olhar para sua história com honestidade e presença.</p>
+                    </div>
+                </div>
+                
+                <div class="faq__item">
+                    <button class="faq__pergunta" aria-expanded="false">
+                        <span>Quanto tempo dura o processo?</span>
+                        <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 5v14M5 12h14"/>
+                        </svg>
+                    </button>
+                    <div class="faq__resposta">
+                        <p>Depende do processo escolhido e da sua jornada individual. A Tatuagem Sistêmica geralmente envolve encontros de preparação antes da sessão de tatuagem. A Liberação Sistêmica tem duração variável conforme a profundidade do trabalho. Conversamos sobre isso na nossa primeira conversa.</p>
+                    </div>
+                </div>
+                
+                <div class="faq__item">
+                    <button class="faq__pergunta" aria-expanded="false">
+                        <span>O atendimento é online ou presencial?</span>
+                        <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 5v14M5 12h14"/>
+                        </svg>
+                    </button>
+                    <div class="faq__resposta">
+                        <p>As consultorias e constelações podem ser realizadas online. A sessão de tatuagem, naturalmente, é presencial. Os detalhes de localização e logística conversamos após o agendamento inicial.</p>
+                    </div>
+                </div>
+                
+                <div class="faq__item">
+                    <button class="faq__pergunta" aria-expanded="false">
+                        <span>Como faço para agendar?</span>
+                        <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 5v14M5 12h14"/>
+                        </svg>
+                    </button>
+                    <div class="faq__resposta">
+                        <p>Clique no botão "Quero Agendar" em qualquer lugar desta página. Você será direcionada para um breve formulário onde compartilha um pouco sobre você e o que busca. A partir daí, entro em contato para conversarmos sobre o melhor caminho para sua jornada.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="cta-final">
+        <div class="container">
+            <div class="cta-final__content reveal">
+                <p class="cta-final__eyebrow">O primeiro passo</p>
+                <h2 class="cta-final__title">Você não precisa carregar<br>o que não é <em>seu.</em></h2>
+                <p class="cta-final__texto">Você pode ter tudo, Senhora! Apenas precisa dar o primeiro passo</p>
+                <button class="btn btn--primary" onclick="abrirModal()">
+                    Quero Agendar
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__brand">
+                    <p class="footer__logo">Carol Costa</p>
+                    <p class="footer__tagline">Tatuagem Sistêmica & Liberação Sistêmica</p>
+                </div>
+                
+                <div class="footer__social">
+                    <a href="https://instagram.com/carolcosta.official" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="2" y="2" width="20" height="20" rx="5"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <circle cx="18" cy="6" r="1" fill="currentColor"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.tiktok.com/@carolcossta9" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copy">© 2025 Carol Costa. Todos os direitos reservados.</p>
+                <p class="footer__credito">
+                    Desenvolvido por 
+                    <a href="https://instagram.com/opatricksimon" target="_blank" rel="noopener noreferrer">@opatricksimon</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CTA Fixo Mobile -->
+    <div class="cta-fixo" id="ctaFixo">
+        <button class="cta-fixo__btn" onclick="abrirModal()">
+            Quero Agendar
+        </button>
+    </div>
+
+    <!-- Modal JotForm -->
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal__overlay" onclick="fecharModal()"></div>
+        <div class="modal__container">
+            <button class="modal__fechar" onclick="fecharModal()" aria-label="Fechar formulário">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 6L6 18M6 6l12 12"/>
+                </svg>
+            </button>
+            
+            <h2 id="modalTitle" class="modal__title">Agende sua conversa</h2>
+            
+            <div class="modal__content" id="modalContent">
+                <div class="modal__spinner" id="modalSpinner">
+                    <div class="spinner"></div>
+                    <p>Carregando formulário...</p>
+                </div>
+                
+                <div class="modal__form" id="modalForm"></div>
+                
+                <div class="modal__fallback" id="modalFallback" style="display: none;">
+                    <p>Não foi possível carregar o formulário.</p>
+                    <a href="https://form.jotform.com/250415140104034" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+                        Abrir Formulário
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ========================================
+        // VARIÁVEIS GLOBAIS
+        // ========================================
+        let formCarregado = false;
+        let timeoutFallback;
+        let modalAberto = false;
+        let lightboxAberto = false;
+
+        const imagensGaleria = [
+            'https://i.postimg.cc/5tXyRGBW/TS1.jpg',
+            'https://i.postimg.cc/mrPk5qQv/TS2.jpg',
+            'https://i.postimg.cc/DzS0MDrV/TS3.jpg'
+        ];
+        let imagemAtual = 0;
+
+        // ========================================
+        // BARRA DE PROGRESSO
+        // ========================================
+        function atualizarProgresso() {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const progresso = (scrollTop / docHeight) * 100;
+            document.getElementById('progressBar').style.width = progresso + '%';
+        }
+
+        // ========================================
+        // HEADER SCROLL
+        // ========================================
+        function atualizarHeader() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        }
+
+        // ========================================
+        // REVEAL ON SCROLL
+        // ========================================
+        function revelarElementos() {
+            const elementos = document.querySelectorAll('.reveal');
+            const windowHeight = window.innerHeight;
+            
+            elementos.forEach(el => {
+                const elementTop = el.getBoundingClientRect().top;
+                const revealPoint = 100;
+                
+                if (elementTop < windowHeight - revealPoint) {
+                    el.classList.add('active');
+                }
+            });
+        }
+
+        // ========================================
+        // CTA FIXO MOBILE
+        // ========================================
+        function atualizarCtaFixo() {
+            const ctaFixo = document.getElementById('ctaFixo');
+            const hero = document.getElementById('hero');
+            const footer = document.querySelector('.footer');
+            
+            const heroBottom = hero.getBoundingClientRect().bottom;
+            const footerTop = footer.getBoundingClientRect().top;
+            const windowHeight = window.innerHeight;
+            
+            if (heroBottom < 0 && footerTop > windowHeight) {
+                ctaFixo.classList.add('visivel');
+            } else {
+                ctaFixo.classList.remove('visivel');
+            }
+        }
+
+        // ========================================
+        // PARALLAX HERO
+        // ========================================
+        function parallaxHero() {
+            const heroImg = document.querySelector('.hero__bg img');
+            if (heroImg && window.scrollY < window.innerHeight) {
+                const speed = 0.3;
+                heroImg.style.transform = `translateY(${window.scrollY * speed}px)`;
+            }
+        }
+
+        // ========================================
+        // FAQ ACCORDION
+        // ========================================
+        function inicializarFaq() {
+            const perguntas = document.querySelectorAll('.faq__pergunta');
+            
+            perguntas.forEach(pergunta => {
+                pergunta.addEventListener('click', () => {
+                    const item = pergunta.parentElement;
+                    const estaAtivo = item.classList.contains('ativo');
+                    
+                    document.querySelectorAll('.faq__item').forEach(i => {
+                        i.classList.remove('ativo');
+                        i.querySelector('.faq__pergunta').setAttribute('aria-expanded', 'false');
+                    });
+                    
+                    if (!estaAtivo) {
+                        item.classList.add('ativo');
+                        pergunta.setAttribute('aria-expanded', 'true');
+                    }
+                });
+            });
+        }
+
+        // ========================================
+        // MODAL
+        // ========================================
+        function abrirModal() {
+            const modal = document.getElementById('modal');
+            modal.classList.add('aberto');
+            document.body.style.overflow = 'hidden';
+            modal.querySelector('.modal__fechar').focus();
+            modalAberto = true;
+            
+            if (!formCarregado) {
+                carregarFormulario();
+            }
+        }
+
+        function fecharModal() {
+            const modal = document.getElementById('modal');
+            modal.classList.remove('aberto');
+            document.body.style.overflow = '';
+            modalAberto = false;
+            
+            if (timeoutFallback) {
+                clearTimeout(timeoutFallback);
+            }
+        }
+
+        function carregarFormulario() {
+            const spinner = document.getElementById('modalSpinner');
+            const formContainer = document.getElementById('modalForm');
+            const fallback = document.getElementById('modalFallback');
+            
+            timeoutFallback = setTimeout(() => {
+                if (!formCarregado) {
+                    spinner.style.display = 'none';
+                    fallback.style.display = 'block';
+                }
+            }, 6000);
+            
+            const script = document.createElement('script');
+            script.type = 'text/javascript';
+            script.src = 'https://form.jotform.com/jsform/250415140104034';
+            
+            script.onload = function() {
+                formCarregado = true;
+                clearTimeout(timeoutFallback);
+                spinner.style.display = 'none';
+                formContainer.classList.add('carregado');
+            };
+            
+            script.onerror = function() {
+                spinner.style.display = 'none';
+                fallback.style.display = 'block';
+            };
+            
+            formContainer.appendChild(script);
+        }
+
+        // ========================================
+        // LIGHTBOX
+        // ========================================
+        function abrirLightbox(index) {
+            imagemAtual = index;
+            const lightbox = document.getElementById('lightbox');
+            const img = document.getElementById('lightboxImg');
+            const contador = document.getElementById('lightboxContador');
+            
+            img.src = imagensGaleria[imagemAtual];
+            contador.textContent = (imagemAtual + 1) + ' / ' + imagensGaleria.length;
+            
+            lightbox.classList.add('aberto');
+            document.body.style.overflow = 'hidden';
+            lightboxAberto = true;
+        }
+
+        function fecharLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.classList.remove('aberto');
+            document.body.style.overflow = '';
+            lightboxAberto = false;
+        }
+
+        function navegarLightbox(direcao) {
+            imagemAtual += direcao;
+            
+            if (imagemAtual < 0) imagemAtual = imagensGaleria.length - 1;
+            if (imagemAtual >= imagensGaleria.length) imagemAtual = 0;
+            
+            const img = document.getElementById('lightboxImg');
+            const contador = document.getElementById('lightboxContador');
+            
+            img.src = imagensGaleria[imagemAtual];
+            contador.textContent = (imagemAtual + 1) + ' / ' + imagensGaleria.length;
+        }
+
+        // ========================================
+        // VERIFICAR URL PARA ABRIR MODAL
+        // ========================================
+        function verificarUrlModal() {
+            const params = new URLSearchParams(window.location.search);
+            if (params.get('openForm') === '1') {
+                abrirModal();
+            }
+        }
+
+        // ========================================
+        // EVENT LISTENERS
+        // ========================================
+        
+        // Teclado: ESC fecha modais, setas navegam lightbox
+        document.addEventListener('keydown', function(e) {
+            // Fechar modal com ESC
+            if (e.key === 'Escape') {
+                if (lightboxAberto) {
+                    fecharLightbox();
+                } else if (modalAberto) {
+                    fecharModal();
+                }
+            }
+            
+            // Navegação do lightbox com setas
+            if (lightboxAberto) {
+                if (e.key === 'ArrowLeft') navegarLightbox(-1);
+                if (e.key === 'ArrowRight') navegarLightbox(1);
+            }
+        });
+
+        // Botão CTA Hero
+        document.getElementById('ctaHero').addEventListener('click', abrirModal);
+
+        // Scroll events (com passive para performance)
+        window.addEventListener('scroll', () => {
+            atualizarProgresso();
+            atualizarHeader();
+            revelarElementos();
+            atualizarCtaFixo();
+            parallaxHero();
+        }, { passive: true });
+
+        // ========================================
+        // INICIALIZAÇÃO
+        // ========================================
+        document.addEventListener('DOMContentLoaded', () => {
+            atualizarProgresso();
+            atualizarHeader();
+            revelarElementos();
+            inicializarFaq();
+            verificarUrlModal();
+        });
+    </script>
+</body>
+</html>
